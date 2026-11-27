@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "TPS5604") (type "KiCad") (uri "${KIPRJMOD}/libs/TPS560430X3FDBVR") (options "") (descr ""))
+	(lib (name "PD_Boost_Parts") (type "KiCad") (uri "${KIPRJMOD}/libs/PD_Boost_parts.kicad_sym") (options "") (descr ""))
+)
